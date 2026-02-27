@@ -1,2 +1,0 @@
-# relatorioAWS
-Exercício da DIO
